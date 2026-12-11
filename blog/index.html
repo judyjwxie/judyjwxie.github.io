@@ -1,0 +1,32 @@
+---
+layout: default
+title: Blog
+---
+
+<a class="back" href="/">← Back to home</a>
+<h1 class="page-title">Blog</h1>
+
+{% if site.posts.size == 0 %}
+<p class="tagline">No posts yet.</p>
+{% else %}
+
+{% if site.categories.size > 1 %}
+<div class="filters" aria-label="Filter posts by topic">
+  <button class="filter active" data-filter="all">All</button>
+  {% for cat in site.categories %}<button class="filter" data-filter="{{ cat[0] }}">{{ cat[0] }}</button>
+  {% endfor %}
+</div>
+{% endif %}
+
+<ul class="pubs">
+  {% for post in site.posts %}
+  <li data-theme="{{ post.categories | first }}">
+    <a class="title" href="{{ post.url }}">{{ post.title }}</a>
+    <span class="authors">{{ post.date | date: "%B %-d, %Y" }}{% if post.categories.first %} · {{ post.categories | first }}{% endif %}</span>
+    {% if post.description %}<span class="venue">{{ post.description }}</span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+
+<script src="/filter.js"></script>
+{% endif %}
