@@ -183,3 +183,9 @@ footer {
 .prose img { max-width: 100%; border-radius: 8px; }
 .prose blockquote { margin: 16px 0; padding-left: 16px; border-left: 3px solid var(--rule); color: var(--muted); }
 .prose code { background: var(--surface); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+
+/* Logos */
+.links { align-items: center; }
+.links a { display: inline-flex; }
+.links svg { width: 22px; height: 22px; }
+.links a { padding: 4px 0; }
