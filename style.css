@@ -190,25 +190,26 @@ footer {
 .links svg { width: 22px; height: 22px; }
 .links a { padding: 4px 0; }
 
-/* Pills in publication */
-.pubs .pill {
+/* Publication link pills */
+.pubs li .venue a.pill {
   display: inline-block;
-  padding: 0 9px;
-  margin-left: 4px;
-  border: 1px solid #2a6f97;      /* your accent color */
-  border-radius: 999px;
-  color: #2a6f97;
-  background: transparent;
+  font: inherit;
   font-size: 0.75rem;
-  font-style: normal;             /* stops the pill inheriting italics if venue is italic */
-  font-weight: 500;
-  line-height: 1.6;
+  font-style: normal;
+  line-height: 1.5;
+  padding: 1px 10px;
+  margin-left: 4px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--accent);
   text-decoration: none;
-  vertical-align: baseline;
+  cursor: pointer;
   transition: background 0.15s, color 0.15s;
 }
-
-.pubs .pill:hover {
-  background: #2a6f97;
-  color: #fff;
+.pubs li .venue a.pill:hover,
+.pubs li .venue a.pill:focus-visible {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
 }
