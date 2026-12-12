@@ -61,10 +61,12 @@ h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01
 .hero p { margin: 0 0 12px; }
 .tagline { color: var(--muted); }
 .portrait {
-  width: 132px;
-  height: 132px;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 1 / 1; 
   object-fit: cover;
-  border-radius: 50%;
+  border-radius: 0; /*no circle*/
   flex-shrink: 0;
 }
 .links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.9rem; }
@@ -159,7 +161,7 @@ footer {
 @media (max-width: 600px) {
   .cards { grid-template-columns: 1fr; }
   .hero { flex-direction: column-reverse; align-items: flex-start; gap: 18px; padding-top: 36px; }
-  .portrait { width: 104px; height: 104px; }
+  .portrait {max-width: 100%}
   .year-group { grid-template-columns: 1fr; gap: 6px; }
   .top nav a { margin-left: 14px; }
 }
