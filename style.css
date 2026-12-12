@@ -146,7 +146,7 @@ footer a:hover { color: var(--accent); }
 .pubs li { margin-bottom: 14px; line-height: 1.45; }
 .pubs li:last-child { margin-bottom: 0; }
 .pubs .title { display: block; color: var(--text); font-weight: 500; }
-.pubs .title:hover { color: var(--accent); text-decoration: none; }
+/*.pubs .title:hover { color: var(--accent); text-decoration: none; }*/
 .pubs .authors, .pubs .venue { display: block; font-size: 0.85rem; color: var(--muted); }
 .pubs .venue a { margin-left: 8px; }
 
@@ -213,5 +213,17 @@ footer {
 .pubs li .venue a.pill:focus-visible {
   background: var(--accent);
   border-color: var(--accent);
+  color: var(--bg);
+}
+
+.pubs li .venue a.pill.gold {
+  border-color: #b8860b;
+  color: #8a6508;
+  background: var(--bg);
+}
+.pubs li .venue a.pill.gold:hover,
+.pubs li .venue a.pill.gold:focus-visible {
+  background: #d4a017;
+  border-color: #d4a017;
   color: var(--bg);
 }
