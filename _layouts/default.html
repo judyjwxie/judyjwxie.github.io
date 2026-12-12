@@ -15,13 +15,17 @@
   <div class="top-inner{% if page.home %} no-brand{% endif %}">
     {% unless page.home %}<a class="name" href="/">Judy Jingwei Xie</a>{% endunless %}
     <nav>
+      <!-- 
       <a href="/"{% if page.home %} class="current"{% endif %}>About</a>
       {% if page.home %}<a href="#selected">Selected</a>{% endif %}
+      -->
       <a href="/publications/"{% if page.url contains '/publications' %} class="current"{% endif %}>Publications</a>
       <a href="/blog/"{% if page.url contains '/blog' %} class="current"{% endif %}>Blog</a>
+      <!-- 
       <a href="/london/"{% if page.url contains '/london' %} class="current"{% endif %}>London</a>
       <a href="/vienna/"{% if page.url contains '/vienna' %} class="current"{% endif %}>Vienna</a>
       <a href="/assets/pdf/CV.pdf">CV</a>
+      -->
     </nav>
   </div>
 </header>
@@ -31,7 +35,7 @@
 </main>
 
 <footer>
-  {% unless page.home %}<a href="/">← Back to home</a> · {% endunless %}© 2026 Judy Xie
+  {% unless page.home %}<a href="/">← Back to home</a> · {% endunless %}© 2026 Judy Jingwei Xie
 </footer>
 
 </body>

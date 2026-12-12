@@ -48,6 +48,7 @@ a:hover { text-decoration: underline; }
 .top nav a { margin-left: 22px; font-size: 0.9rem; color: var(--muted); }
 .top nav a:hover { color: var(--text); text-decoration: none; }
 
+
 /* Hero */
 .hero {
   display: flex;
@@ -109,8 +110,7 @@ h2 {
 .back:hover { color: var(--accent); text-decoration: none; }
 .page-title { margin-top: 12px; }
 .top nav a.current { color: var(--text); }
-.top-inner.no-brand { justify-content: flex-start; }
-.top-inner.no-brand nav a { margin: 0 22px 0 0; }
+.top nav { margin-left: auto; }
 footer a { color: var(--muted); }
 footer a:hover { color: var(--accent); }
 
