@@ -1,0 +1,37 @@
+---
+layout: default
+title: Places
+---
+
+<a class="back" href="/">← Back to home</a>
+<h1 class="page-title">Places</h1>
+
+<p>
+  Places shape me as a person. I was born and raised in Hangzhou, a bustling technology hub in the southeast of 
+  China (not to be confused with Guangzhou) with beautiful mountains and lakes that ancient poets come to praise. 
+  Marco Polo, upon his journey along the Silk Road, called my hometown heaven on earth. At the age of 15, teenage 
+  angst combined with serendipity brought me to the rural American South, where people live such different lives, 
+  and my brain chemistry was forever changed. Since that first big journey, I have been going from one place to 
+  the next. Sometimes it blows my mind that I get to stand on a continent so far away, living a life that
+  my great grandmother, who had her feet bound since girlhood, would never be able to fathom, but that is another 
+  story.
+</p>
+<p>
+  When I think of a periods of my life, I often reminisce about the people I am with in specific spaces, as if 
+  I can walk through them in my mind. People and friends might move away, but the places where memories are made 
+  often remain. My friend Nivedina says the best gift is getting to experience a new city from the perspective of 
+  a friend. If you ever visit one of the places I call home, I hope I can show you around from the internet.
+</p>
+
+<div class="place-cards">
+  {% assign cities = site.pages | where_exp: "p", "p.city" | sort: "name" %}
+  {% for c in cities %}
+  <a class="place-card" href="{{ c.url }}">
+    <img src="{{ c.image }}" alt="{{ c.name }}" loading="lazy">
+    <span class="body">
+      <span class="place-name">{{ c.name }}</span>
+      <span class="place-desc">{{ c.blurb }}</span>
+    </span>
+  </a>
+  {% endfor %}
+</div>
