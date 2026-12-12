@@ -236,15 +236,16 @@ footer {
 #places-guides .cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 1.5rem;
-  margin: 2rem 0;
+  gap: 1rem;
+  align-items: start;      /* cards keep their own height instead of stretching */
+  margin: 1.5rem 0;
 }
 
 #places-guides .card {
-  display: flex;
-  flex-direction: column;
+  display: grid;           /* lets the title and photo share the same cell */
   overflow: hidden;
   border: 1px solid var(--rule);
+  margin: 0;
   border-radius: 0.5rem;
   background: var(--bg);
   color: inherit;
@@ -253,28 +254,37 @@ footer {
 }
 
 #places-guides .card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-3px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
 }
 
 #places-guides .card img {
-  order: -1;               /* photo on top, even though the title comes first in the HTML */
+  grid-area: 1 / 1;
   display: block;
   width: 100%;
-  max-width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;     /* this is what stops the giant photos */
+  aspect-ratio: 4 / 3;
   object-fit: cover;
+  transition: filter 0.2s ease;
+}
+
+#places-guides .card:hover img {
+  filter: brightness(1.1);
 }
 
 #places-guides .card-title {
-  padding: 0.9rem 1.1rem 0.2rem;
-  font-size: 1.1rem;
+  grid-area: 1 / 1;        /* same cell as the photo, so it sits on top of it */
+  align-self: end;         /* anchored to the bottom of the photo */
+  z-index: 1;
+  padding: 2.5rem 1.1rem 0.9rem;
+  font-size: 1.4rem;
   font-weight: 600;
+  color: #fff;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0));
 }
 
 #places-guides .credit {
-  padding: 0 1.1rem 0.9rem;
+  grid-row: 2;
+  padding: 0.5rem 1.1rem;
   font-size: 0.7rem;
-  color: var(--muted);
+  color: #999;
 }
