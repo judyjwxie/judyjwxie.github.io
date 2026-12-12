@@ -234,7 +234,7 @@ footer {
 
 #places-guides .credit {
   display: block;
+  color: var(--muted);
   padding: 0 1.1rem 0.9rem;
-  font-size: 0.75rem;
-  opacity: 0.65;
+  font-size: 0.7rem;
 }
