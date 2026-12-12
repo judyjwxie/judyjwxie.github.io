@@ -231,3 +231,10 @@ footer {
   border-color: #d4a017;
   color: var(--bg);
 }
+
+#places-guides .credit {
+  display: block;
+  padding: 0 1.1rem 0.9rem;
+  font-size: 0.75rem;
+  opacity: 0.65;
+}
