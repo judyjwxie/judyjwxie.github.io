@@ -146,6 +146,10 @@ footer a:hover { color: var(--accent); }
 .pubs li { margin-bottom: 14px; line-height: 1.45; }
 .pubs li:last-child { margin-bottom: 0; }
 .pubs .title { display: block; color: var(--text); font-weight: 500; }
+.pubs .title:hover,
+.pubs .title:focus-visible {
+  text-decoration: none;
+}
 /*.pubs .title:hover { color: var(--accent); text-decoration: none; }*/
 .pubs .authors, .pubs .venue { display: block; font-size: 0.85rem; color: var(--muted); }
 .pubs .venue a { margin-left: 8px; }
