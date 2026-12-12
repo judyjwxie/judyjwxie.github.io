@@ -189,3 +189,26 @@ footer {
 .links a { display: inline-flex; }
 .links svg { width: 22px; height: 22px; }
 .links a { padding: 4px 0; }
+
+/* Pills in publication */
+.pubs .pill {
+  display: inline-block;
+  padding: 0 9px;
+  margin-left: 4px;
+  border: 1px solid #2a6f97;      /* your accent color */
+  border-radius: 999px;
+  color: #2a6f97;
+  background: transparent;
+  font-size: 0.75rem;
+  font-style: normal;             /* stops the pill inheriting italics if venue is italic */
+  font-weight: 500;
+  line-height: 1.6;
+  text-decoration: none;
+  vertical-align: baseline;
+  transition: background 0.15s, color 0.15s;
+}
+
+.pubs .pill:hover {
+  background: #2a6f97;
+  color: #fff;
+}
