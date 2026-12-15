@@ -16,6 +16,6 @@ Turns out there are a lot of useful public data in the nonprofit sector, which i
   src="{{ '/assets/plotly/env_org_financial.html' }}"
   width="100%"
   height="500"
-  style="border:none;"
+  style="border:none; color-scheme:normal; background:transparent;"
   loading="lazy">
 </iframe>
