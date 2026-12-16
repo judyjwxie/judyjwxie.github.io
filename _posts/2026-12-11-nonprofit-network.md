@@ -11,7 +11,7 @@ The blog explores the environmental nonprofit landscape and grants for a subset 
 ## The environmental nonprofit landscape
 As of 2024, there are 11,338 environmental nonprofits in the United States, which is just short of 2% of all nonprofits. These nonprofits received almost $6 billion grants from other nonprofits and private foundations, which is 1.84% of all grants received. As a point of comparison, the [Funding Trends report](https://www.climateworks.org/report/funding-trends-2026/) by Climateworks Foundation identified $11.7-18.4 billion climate mitigation funding from both foundations and individuals in 2024, exceeding the 2% threshold for the first time. Individual contributions made a big difference there. 
 
-There is a huge range of organizations out there. While 99.6% of environmental nonprofits operate with less than $10 million of revenue, there are 24 organizations operating above that scale (Figure 1). The largest organization by revenue is New Venture Fund, followed by Environmental Defense Fund. The largest organization by employee count is Great Hearts America – Texas, which is interestingly a K-12 charter school somehow assigned in the environmental category. The top five subgroup categories by revenue were identified as (1) Natural Resources Conservation and Protection, (2) Environmental Education and Outdoor Survival Programs, (3) Water Resource, Wetlands Conservation and Management, (4) Land Resources Conservation, and (5) Alliance/Advocacy Organizations. Check out Figure 1 to explore the environmental nonprofits that you might know. 
+There is a huge range of organizations out there. While 99.6% of environmental nonprofits operate with less than $10 million of revenue, there are 24 organizations operating above that scale (Figure 1). The largest organization by revenue is New Venture Fund, followed by Environmental Defense Fund. The largest organization by employee count is Great Hearts America – Texas, which is interestingly a K-12 charter school somehow assigned in the environmental category. The top five subgroup categories by revenue were identified as (1) Natural Resources Conservation and Protection, (2) Environmental Education and Outdoor Survival Programs, (3) Water Resource, Wetlands Conservation and Management, (4) Land Resources Conservation, and (5) Alliance/Advocacy Organizations. Hover on a circle in Figure 1 to explore the environmental nonprofits that you might know. 
 
 <figure class="plot-figure">
   <iframe
@@ -36,13 +36,11 @@ Admittedly, the full set of environmental nonprofits and the money flowing acros
     src="{{ '/assets/plotly/nonprofit-network/sankey_advocacy.html'}}"
     marginwidth="0" 
     marginheight="0"
-    width="100%"
-    height="450"
-    style="border:none; background:transparent;"
+    style="width:100%; height:620px; border:none; overflow:hidden; background:transparent;"
     loading="lazy">
   </iframe>
   <figcaption>
-    <strong>Figure 2.</strong> The flow of grants to environmental advocacy groups. The nodes represent major nonprofit categories (left) and top ten environmental advocacy groups. The edges represent the amount of grants given. 
+    <strong>Figure 2.</strong> The flow of grants to environmental advocacy groups. The nodes represent major nonprofit categories (left) and top ten environmental advocacy groups (right). The edges represent the amount of grants given. 
   </figcaption>
 </figure>
 
