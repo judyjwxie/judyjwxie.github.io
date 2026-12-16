@@ -13,28 +13,38 @@ As of 2024, there are 11,338 environmental nonprofits in the United States, whic
 
 There is a huge range of organizations out there. While 99.6% of environmental nonprofits operate with less than $10 million of revenue, there are 24 organizations operating above that scale (Figure 1). The largest organization by revenue is New Venture Fund, followed by Environmental Defense Fund. The largest organization by employee count is Great Hearts America – Texas, which is interestingly a K-12 charter school somehow assigned in the environmental category. The top five subgroup categories by revenue were identified as (1) Natural Resources Conservation and Protection, (2) Environmental Education and Outdoor Survival Programs, (3) Water Resource, Wetlands Conservation and Management, (4) Land Resources Conservation, and (5) Alliance/Advocacy Organizations. Check out Figure 1 to explore the environmental nonprofits that you might know. 
 
-<iframe
-  src="{{ '/assets/plotly/nonprofit-network/env_org_financial.html' }}"
-  marginwidth="0" 
-  marginheight="0"
-  width="100%"
-  height="450"
-  style="border:none; background:transparent;"
-  loading="lazy">
-</iframe>
+<figure class="plot-figure">
+  <iframe
+    src="{{ '/assets/plotly/nonprofit-network/env_org_financial.html'}}"
+    marginwidth="0" 
+    marginheight="0"
+    width="100%"
+    height="450"
+    style="border:none; background:transparent;"
+    loading="lazy">
+  </iframe>
+  <figcaption>
+    <strong>Figure 1.</strong> Environmental nonprofits by revenue and expenses in 2024. The colors represent the nonprofit categories, which is specified for top five categories or gray for others. The circle sizes represent the number of employees. 
+  </figcaption>
+</figure>
 
 ## Unrestricted grants to advocacy groups
 Admittedly, the full set of environmental nonprofits and the money flowing across them can be difficult to parse and understand. I decided to focus on Alliance/Advocacy Organizations since I am a bit more familiar with what they do. In 2024, 2964 individual grants with a total of $833 million were transferred from 700 grant makers (162 nonprofit categories) to 328 environmental advocacy organizations. Focusing on the top 10 advocacy groups by revenue, we can still identify 249 grant makers from 62 nonprofit categories. These top advocacy groups were primarily funded by philanthropies, capacity building organizations, and other environmental nonprofits (Figure 2). Most of these advocacy groups have diversified funding sources, while Sierra Club was funded primarily by the Sierra Club Foundation (94.6%). The Sierra Club Foundation most likely has a diversified funder profile, but it is interesting to notice the different fundraising mechanisms. Among the top advocacy groups, Environmental Defense Fund and Natural Resource Defense Council also at times serve the grant maker role for other organizations. 
 
-<iframe
-  src="{{ '/assets/plotly/nonprofit-network/sankey_advocacy.html' }}"
-  marginwidth="0" 
-  marginheight="0"
-  width="100%"
-  height="450"
-  style="border:none; background:transparent;"
-  loading="lazy">
-</iframe>
+<figure class="plot-figure">
+  <iframe
+    src="{{ '/assets/plotly/nonprofit-network/sankey_advocacy.html'}}"
+    marginwidth="0" 
+    marginheight="0"
+    width="100%"
+    height="450"
+    style="border:none; background:transparent;"
+    loading="lazy">
+  </iframe>
+  <figcaption>
+    <strong>Figure 2.</strong> The flow of grants to environmental advocacy groups. The nodes represent major nonprofit categories (left) and top ten environmental advocacy groups. The edges represent the amount of grants given. 
+  </figcaption>
+</figure>
 
 Based on the purposes reported to the Internal Revenue Service, most grants were described by terms like "general support", "exempt purpose", or "operating support". One potential interpretation is that perhaps funders for advocacy groups are providing unrestricted support, trusting the recipients to conduct work that best fits their organizational goals. For example, the $81.5 million from Fidelity Investments Charitable Gift Fund to Environmental Defense Fund likely reflects the programmatic expertise of the grantee. Alternatively, many nonprofits may not describe grant purposes with details when they file taxes. Some organizations like Climateworks Foundation provide more detailed specificity, while most others don't.
 
