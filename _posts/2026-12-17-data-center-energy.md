@@ -18,6 +18,7 @@ The expansion of data center projects is undoubtedly impacting how utilities are
     marginwidth="0" 
     marginheight="0"
     width="100%"
+    height="450"
     style="border:none; background:transparent;"
     loading="lazy">
   </iframe>
