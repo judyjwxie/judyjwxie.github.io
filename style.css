@@ -301,6 +301,12 @@ figure.plot-figure figcaption {
   opacity: 0.75;  
 }
 
+figure.plot-figure .plot-frame {
+  display: block;
+  width: 100%;
+  height: 450px;
+}
+
 /* allow wider figures for mobile */
 @media (max-width: 640px) {
   figure.plot-figure {
