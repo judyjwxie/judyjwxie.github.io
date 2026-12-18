@@ -18,12 +18,11 @@ The expansion of data center projects is undoubtedly impacting how utilities are
     marginwidth="0" 
     marginheight="0"
     width="100%"
-    height="450"
     style="border:none; background:transparent;"
     loading="lazy">
   </iframe>
   <figcaption>
-    <strong>Figure 1.</strong> Historical electricity demand and 2006-2025 projections for Georgia Power. Data from FERC Form 714 compiled by PUDL and figure design inspired by <a href="https://bipartisanpolicy.org/report/electricity-demand-growth-and-data-centers/">Koomey <i>et. al.</i></a> 
+    <strong>Figure 1.</strong> Historical electricity demand and 2006-2025 projections for Georgia Power. Data from FERC Form 714 compiled by PUDL and figure design inspired by <a href="https://bipartisanpolicy.org/report/electricity-demand-growth-and-data-centers/">Koomey <i>et al.</i> 2025</a>. 
   </figcaption>
 </figure>
 

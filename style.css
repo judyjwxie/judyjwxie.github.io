@@ -300,3 +300,20 @@ figure.plot-figure figcaption {
   line-height: 1.4;
   opacity: 0.75;  
 }
+
+/* allow wider figures for mobile */
+@media (max-width: 640px) {
+  figure.plot-figure {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+  }
+
+  figure.plot-figure .plot-frame {
+    height: 600px;
+  }
+
+  figure.plot-figure figcaption {
+    padding: 0 1rem;
+  }
+}
